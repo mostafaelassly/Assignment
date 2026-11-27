@@ -1,5 +1,6 @@
-name: mostafa elassly
-student id : 2025001351
+;name: mostafa elassly
+;student id : 2025001351
+Program: Add two 8-bit number,sum 
 LDA 2050H
 CMA
 STA 2051H
