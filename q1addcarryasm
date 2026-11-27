@@ -1,5 +1,6 @@
-name: mostafa elassly
-syudent id :2025001351
+;name: mostafa elassly
+;syudent id :2025001351
+Program:  carry
 LDA 2050H
 MOV B, A
 LDA 2051H
